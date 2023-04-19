@@ -52,7 +52,6 @@ Each request will spawn a new process. Future releases will implement a download
 string       // started process UUIDv4 (e.g. d856b872-4f7d-487f-a29e-c2ea8c71592f)
 ```
 
-```
 **Example code**
 
 ```py
