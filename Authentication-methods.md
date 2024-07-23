@@ -1,4 +1,4 @@
-yt-dlp support two main Authentication schemes:
+yt-dlp support two main authentication schemes:
 - Username/password based authentication
 - OpenID authentification
 
