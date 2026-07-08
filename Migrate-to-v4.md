@@ -52,7 +52,7 @@ openid:
   openid_provider_url: https://...
   openid_client_id: a20e0aewj0dja09duj0sa
   openid_client_secret: secreta98uhcoskodjlzkks
-  openid_redirect_url: https://...
+  openid_redirect_url: https://yt-dlp-webui.yourdomain.tld/auth/openid/signin
   openid_email_whitelist: 
     - example1@example.com
     - example2@example.com
